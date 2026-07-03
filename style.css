@@ -1,0 +1,356 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+
+body {
+  background: #f4f7fc;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  background: white;
+  border-radius: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  padding: 30px 25px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.logo h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+}
+.logo span {
+  color: #2563eb;
+}
+.logo small {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.contact-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 60px;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-call {
+  background: #22c55e;
+  color: white;
+}
+.btn-call:hover {
+  background: #16a34a;
+  transform: scale(1.02);
+}
+
+.btn-wp {
+  background: #25d366;
+  color: white;
+}
+.btn-wp:hover {
+  background: #1da851;
+  transform: scale(1.02);
+}
+
+.btn i {
+  font-size: 18px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  padding: 25px 30px;
+  border-radius: 24px;
+  margin-bottom: 35px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.hero-text h2 {
+  font-size: 26px;
+  color: #0f172a;
+}
+.hero-text p {
+  color: #334155;
+  margin-top: 6px;
+  font-size: 16px;
+}
+.hero-badge {
+  background: #2563eb;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 60px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Car Grid */
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-title i {
+  color: #2563eb;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.car-card {
+  background: white;
+  border-radius: 24px;
+  padding: 20px 18px 22px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+  border: 1px solid #e9eef3;
+  transition: 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+.car-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.06);
+  border-color: #b9d0f0;
+}
+
+.car-img {
+  width: 100%;
+  height: 180px;
+  background: #eef2f6;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.car-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.car-card:hover .car-img img {
+  transform: scale(1.05);
+}
+
+.car-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.car-type {
+  font-size: 14px;
+  color: #64748b;
+  margin: 2px 0 10px;
+}
+.car-features {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #334155;
+  margin: 8px 0 14px;
+  flex-wrap: wrap;
+}
+.car-features i {
+  color: #2563eb;
+  width: 18px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 6px 0 16px;
+}
+.price small {
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.book-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+.book-row .btn {
+  flex: 1;
+  justify-content: center;
+  padding: 10px 10px;
+  font-size: 14px;
+  border-radius: 40px;
+}
+.btn-book-call {
+  background: #1e293b;
+  color: white;
+}
+.btn-book-call:hover {
+  background: #0f172a;
+}
+.btn-book-wp {
+  background: #075e54;
+  color: white;
+}
+.btn-book-wp:hover {
+  background: #054a41;
+}
+
+/* Partners Section */
+.partners-section {
+  margin: 45px 0 30px;
+  padding: 30px 25px;
+  background: linear-gradient(135deg, #f8fafc, #eef2f6);
+  border-radius: 28px;
+  border: 1px solid #e2e8f0;
+}
+
+.partners-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.partners-title i {
+  color: #2563eb;
+}
+.partners-title small {
+  font-size: 16px;
+  font-weight: 400;
+  color: #64748b;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.partner-card {
+  background: white;
+  padding: 22px 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+  border: 1px solid #e9eef3;
+  transition: 0.2s;
+  text-align: center;
+}
+.partner-card:hover {
+  border-color: #b9d0f0;
+  transform: translateY(-3px);
+}
+
+.partner-avatar {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+.partner-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.partner-role {
+  font-size: 14px;
+  color: #2563eb;
+  font-weight: 600;
+  margin: 4px 0 8px;
+}
+.partner-desc {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+.partner-contact {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+.partner-contact a {
+  color: #1e293b;
+  font-size: 18px;
+  transition: 0.2s;
+  padding: 6px 12px;
+  border-radius: 40px;
+  background: #f1f5f9;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.partner-contact a:hover {
+  background: #2563eb;
+  color: white;
+}
+.partner-contact a i {
+  font-size: 16px;
+}
+
+.footer-note {
+  text-align: center;
+  margin-top: 30px;
+  color: #64748b;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 22px;
+  font-size: 15px;
+}
+.footer-note i {
+  color: #2563eb;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container { padding: 20px 15px; }
+  .header { flex-direction: column; align-items: start; }
+  .hero { flex-direction: column; align-items: start; gap: 15px; }
+  .hero-text h2 { font-size: 22px; }
+  .partners-grid { grid-template-columns: 1fr; }
+  .car-img { height: 140px; }
+}

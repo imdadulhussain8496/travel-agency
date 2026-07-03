@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Sensitive data
+.env
+config.php
+
+# Images (optional - agar images nahi upload karni hain)
+# images/*.jpg
+# images/*.png
